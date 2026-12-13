@@ -347,7 +347,8 @@ KINETIX explores the mathematical and computational foundations of robotic manip
 
 **Developer:** Madhur Gahlot , Ishann Sugandh
 
-- **GitHub:** [MadhurGahlot](https://github.com/MadhurGahlot)
+- **GitHub:** [Madhur Gahlot](https://github.com/MadhurGahlot) 
+- **GitHub:** [Ishann Sugandh](https://github.com/Sugandh04)
 - **Repository:** [KINETIX](https://github.com/MadhurGahlot/kinetix)
 - **Email:** 236301126@gkv.ac.in
 
