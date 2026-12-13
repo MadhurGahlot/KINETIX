@@ -1,0 +1,27 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+kinetix/
+.kinetix
+kinetix
+build/
+dist/
+*.egg-info/
+
+# Simulation output artifacts (keep folder structure via .gitkeep)
+data/logs/*.csv
+data/logs/*.png
+!data/logs/.gitkeep
+
+# IDE / OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.antigravity/
+.antigravity
+.antigravityignore
