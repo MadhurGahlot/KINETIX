@@ -351,6 +351,7 @@ KINETIX explores the mathematical and computational foundations of robotic manip
 - **GitHub:** [Ishann Sugandh](https://github.com/Sugandh04)
 - **Repository:** [KINETIX](https://github.com/MadhurGahlot/kinetix)
 - **Email:** 236301126@gkv.ac.in
+- **Email:** 236301101@gkv.ac.in
 
 ---
 
